@@ -4,7 +4,7 @@
 ###
 
 <p align="left">
-  • 💻 Computer Engineering Student<br>
+  • 💻 Computer Engineer<br>
   
   • 🏦 Banking industry experience in software development, data analysis, and process management.<br>
   
@@ -12,7 +12,7 @@
   
   • 📊 Currently at Itaú Unibanco, working with data analysis, project management, process optimization, and business insights.<br>
   
-  • 🌎 Proficient in English.<br>
+  • 🌎 Languages: Portuguese (native) · English (advanced).<br>
   
   • ☁️ Continuously expanding my knowledge in Cloud Computing, Data, and Artificial Intelligence.<br>
   
